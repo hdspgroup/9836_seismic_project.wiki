@@ -1,0 +1,1 @@
+En esta página se realizará la documentación del proyecto 9836: Nuevas tecnologías computacionales para el diseño de geometrías de adquisición sísmica 3D con muestreo compresivo para la reducción de costos económicos e impactos ambientales en la exploración de hidrocarburos en cuencas terrestres colombianas. 
