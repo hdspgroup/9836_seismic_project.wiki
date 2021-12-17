@@ -1,0 +1,1 @@
+El objetivo primordial de la elaboración de este documento, se relaciona con las mejores prácticas de uso que se deben tener con relación al software para lograr obtener los resultados adecuados.
