@@ -2,9 +2,7 @@
 En los últimos meses se realizó una interfaz gráfica del software con la cual se pondrán lanzar los distintos algoritmos de procesamiento de datos sísmicos desarrollados en este proyecto. Para esto, lo primero que se realizó fue el diseño de la interfaz de usuario en el programa QT Designer, como se muestra en la Figura 1. 
 
  
-
- 
-![](https://github.com/carlosh93/9836_seismic_project/raw/main/assets/imgs/uso.png)
+![](https://github.com/carlosh93/9836_seismic_project/raw/main/assets/imgs/uso.png =250x250)
 Figura 1. Diseño de las interfaces de usuario (UI) en el software QT Designer. 
 
  
