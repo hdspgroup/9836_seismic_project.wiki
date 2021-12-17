@@ -4,7 +4,7 @@ En los últimos meses se realizó una interfaz gráfica del software con la cual
  
 
  
-
+![](https://github.com/carlosh93/9836_seismic_project/raw/main/assets/imgs/uso.png)
 Figura 1. Diseño de las interfaces de usuario (UI) en el software QT Designer. 
 
  
