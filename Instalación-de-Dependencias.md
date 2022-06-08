@@ -99,5 +99,16 @@ paquetes requeridos con:
 
 `pip install -r requirements.txt`
 
+### **Instalar Pycharm**
 
+PyCharm es un entorno de desarrollo integrado utilizado en programación informática, concretamente para el lenguaje de programación Python.
 
+Esta aplicación se puede instalar de la misma manera en Linux o en Windows. Primero, se debe descargar la aplicación edición [Community](https://www.jetbrains.com/es-es/pycharm/download/).
+
+Una vez descargada, se abre el archivo y se debe avanzar presionando en `Next` y aceptando los términos y condiciones.
+
+Cuando se llegué a la siguiente ventana, existen varias opciones a seleccionar, aquí se recomienda seleccionar la opción escogida en la ventana, las otras pueden ser opcionales.
+
+![image](https://user-images.githubusercontent.com/58752635/172509930-dba675b2-fa48-431d-b78f-b507ebedea28.png)
+
+Se avanza y finalmente se realiza la instalación presionando en `Install`.
