@@ -5,14 +5,13 @@ Esta es una guía para instalar las dependencias necesarias para poder ejecutar 
 ### **Prerequisitos**
 
 1. Instalar anaconda.
-2. Crear entorno virtual en anaconda. 
+2. Crear entorno virtual en anaconda e instalar dependencias.
 3. Instalar Pycharm.
-4. Instalar dependencias en el entorno virtual creado.
-5. Correr `main_window.py` con el entorno virtual creado.
+4. Correr `main_window.py` en Pycharm con el entorno virtual creado.
 
 De acuerdo al sistema operativo las anteriores instrucciones se puede cumplir de la siguiente manera:
 
-### **Instalación de anaconda**
+### **1. Instalación de anaconda**
 
 **Linux**
 
@@ -61,7 +60,7 @@ Al llegar a la siguiente ventana es importante se se seleccione la primera opci�
 
 Finalmente, se presiona en `Instalar` y se espera hasta que anaconda queda instalado.
 
-### **Creando un entorno virtual**
+### **2. Creando un entorno virtual**
 
 En linux se debe abrir una nueva terminal `Ctrl + Alt + T`.
 En windows se debe ingresar al menú de inicio y abrir `Anaconda Prompt` que es una terminal para Windows.
@@ -99,7 +98,7 @@ paquetes requeridos con:
 
 `pip install -r requirements.txt`
 
-### **Instalar Pycharm**
+### **3. Instalar Pycharm**
 
 PyCharm es un entorno de desarrollo integrado utilizado en programación informática, concretamente para el lenguaje de programación Python.
 
@@ -112,3 +111,7 @@ Cuando se llegué a la siguiente ventana, existen varias opciones a seleccionar,
 ![image](https://user-images.githubusercontent.com/58752635/172509930-dba675b2-fa48-431d-b78f-b507ebedea28.png)
 
 Se avanza y finalmente se realiza la instalación presionando en `Install`.
+
+### **4. Correr `main_window.py` en Pycharm con el entorno virtual creado**
+
+Ahora se debe abrir Pycharm y se observará el siguiente menú:
