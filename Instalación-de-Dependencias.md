@@ -9,6 +9,8 @@ Esta es una guía para instalar las dependencias necesarias para poder ejecutar 
 3. Instalar Pycharm.
 4. Correr `main_window.py` en Pycharm con el entorno virtual creado.
 
+## **Instalación paso a paso**
+
 De acuerdo al sistema operativo las anteriores instrucciones se puede cumplir de la siguiente manera:
 
 ### **1. Instalación de anaconda**
