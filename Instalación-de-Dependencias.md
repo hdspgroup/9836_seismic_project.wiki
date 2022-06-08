@@ -154,3 +154,15 @@ Luego presionamos al resto `OK` hasta volver a la interfaz principal de Pycharm 
 
 ![ocho](https://user-images.githubusercontent.com/58752635/172514300-752a5360-3c8b-432e-80fa-61f55b060d9b.png)
 
+Aquí se siguen los siguientes pasos:
+
+1. Seleccionar el icono que permitirá escojer el archivo a ejecutar.
+2. Seleccionar el archivo a ejecutar.
+3. Presionar `OK`.
+4. Presionar `OK` nuevamente.
+
+Con esto el archivo estará listo para ser ejecutado.
+
+![nueve](https://user-images.githubusercontent.com/58752635/172515025-2b99519b-58d2-41a4-89aa-8e2289576e79.png)
+
+Finalmente, presionamos en el botón de ejecución que se encuentra en la siguiente imagen y la aplicación será ejecutada y listo para ser usada.
