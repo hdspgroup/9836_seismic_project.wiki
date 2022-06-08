@@ -53,11 +53,20 @@ Debe presionar `ENTER`, luego aceptar los términos escribiendo `yes` y presiona
 
 En este caso se puede instalar mediante la interfaz gráfica ingresando al sitio web de [anaconda](https://www.anaconda.com/) y descargando la aplicación para windows.
 
+Una vez descargada, se de avanzar cliqueando en `Next` y aceptando los términos y condiciones.
 
+Al llegar a la siguiente ventana es importante se se seleccione la primera opción, que genera la advertencia de abajo en rojo.
 
-**Creando un entorno virtual**
+![image](https://user-images.githubusercontent.com/58752635/172508056-83aec61a-705c-4e14-ad08-0f55b57dc3cf.png)
 
-Se debe abrir una nueva terminal `Ctrl + Alt + T` e ingresar el siguiente comando:
+Finalmente, se presiona en `Instalar` y se espera hasta que anaconda queda instalado.
+
+### **Creando un entorno virtual**
+
+En linux se debe abrir una nueva terminal `Ctrl + Alt + T`.
+En windows se debe ingresar al menú de inicio y abrir `Anaconda Prompt` que es una terminal para Windows.
+
+Una vez abierta la terminal ingresar el siguiente comando:
 
 ```
 conda create -n nombre_entorno python=3.9
@@ -70,7 +79,25 @@ Una vez creado el entorno, se podrá acceder a él mediante:
 ```
 conda activate nombre_entorno
 ```
-Aquí se podrá instalar las dependencias requeridas para el funcionamiento de la aplicación.
+Aquí se podrá instalar las dependencias requeridas para el funcionamiento de la aplicación, las cuales son:
+
+```
+pip install numpy
+pip install matplotlib
+pip install scikit-image
+pip install scipy
+```
+
+o de forma rápida:
+
+```
+pip install numpy matplotlib scikit-image scipy
+```
+
+Los recursos principales para construir la Aplicación se encuentran en la carpeta `gui`. Para ejecutar la aplicación, primero asegúrese de haber instalado el
+paquetes requeridos con:
+
+`pip install -r requirements.txt`
 
 
 
