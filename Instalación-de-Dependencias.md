@@ -12,7 +12,7 @@ Esta es una guía para instalar las dependencias necesarias para poder ejecutar 
 
 De acuerdo al sistema operativo las anteriores instrucciones se puede cumplir de la siguiente manera:
 
-#### **Linux**
+### **Linux**
 
 Abrir una terminal `Ctrl + Alt + T` y seguir los siguientes pasos:
 
@@ -49,7 +49,7 @@ Please, press ENTER to continue
 
 Debe presionar `ENTER`, luego aceptar los términos escribiendo `yes` y presionar nuevamente `Enter`. Finalmente, se le dará una locación donde será instalado el programa, se recomienda dejar la ruta por defecto, entonces se presiona nuevamente `Enter`. Esto hará que finalmente anaconda sea instalada en el sistema operativo.
 
-#### **Windows**
+### **Windows**
 
 **Instalación de conda**
 
