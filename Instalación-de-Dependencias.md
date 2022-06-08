@@ -147,6 +147,10 @@ Realizando nuevamente un seguimiento para cargar el entorno virtual, se hace lo 
 
 ![siete](https://user-images.githubusercontent.com/58752635/172513084-8ee9c0e0-89e8-4b37-b7f3-e04a871dd00c.png)
 
-Luego presionamos al resto `OK` hasta volver a la interfaz principal de Pycharm y con esto el entorno virtual estaría listo, ahora falta ejecutar el archivo que permitirá ejecutar el software.
+Luego presionamos al resto `OK` hasta volver a la interfaz principal de Pycharm y con esto el entorno virtual estaría listo, ahora falta ejecutar el archivo que permitirá ejecutar el software. Para ello, se siguen los siguientes pasos:
 
+1. Seleccionar `Add Configuration...`.
+2. En el botón (+) se lecciona `Python`.
+
+![ocho](https://user-images.githubusercontent.com/58752635/172514300-752a5360-3c8b-432e-80fa-61f55b060d9b.png)
 
