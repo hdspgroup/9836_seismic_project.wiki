@@ -115,3 +115,36 @@ Se avanza y finalmente se realiza la instalación presionando en `Install`.
 ### **4. Correr `main_window.py` en Pycharm con el entorno virtual creado**
 
 Ahora se debe abrir Pycharm y se observará el siguiente menú:
+
+![seis](https://user-images.githubusercontent.com/58752635/172511237-dc78f954-7924-4a4f-b731-b96722e1764d.png)
+
+En este menú se debe abrir el proyecto que es el software de sísmica, siguiendo el orden:
+
+1. Seleccionar `Open` o `Abrir`.
+2. Seleccionar el folder donde se encuentran alojados todos los archivos del software.
+3. Seleccionar `OK`.
+
+Esto permitirá abrir el software de sísmica. Ahora se debe agregar el entorno al proyecto cargado en Pycharm, para ello, se ingresa a `File` -> `Settings`.
+
+![image](https://user-images.githubusercontent.com/58752635/172511693-64740267-b773-4ad2-9cd7-b51298568877.png)
+
+Esto abrirá un nuevo menú donde se debe seleccionar a la izquierda, el botón donde aparece el nombre del proyecto abierto `Project: 9836_seismic_project`, y luego a la derecha, se presiona `Python Interpreter`.
+
+![image](https://user-images.githubusercontent.com/58752635/172511872-5aa0f60a-508b-4ce2-ac32-d91bfcffd5be.png)
+
+Aquí se observar que no hay ningún interprete (el cual es el entorno virtual) asignado al proyecto que se acaba de abrir, por lo que seleccionamos en `Add...` para buscarlo y agregarlo.
+
+![image](https://user-images.githubusercontent.com/58752635/172512378-187dc99a-127f-4db3-90ec-231af038f649.png)
+
+Realizando nuevamente un seguimiento para cargar el entorno virtual, se hace lo siguiente:
+
+1. Seleccionar `Conda Environment`.
+2. Seleccionar `Existing environment`.
+3. Seleccionar el `Interpreter` (generalmente aparece por defecto al haber instalado previamente el entorno virtual con `Anaconda Prompt`.
+4. Presionar `OK`.
+
+![siete](https://user-images.githubusercontent.com/58752635/172513084-8ee9c0e0-89e8-4b37-b7f3-e04a871dd00c.png)
+
+Luego presionamos al resto `OK` hasta volver a la interfaz principal de Pycharm y con esto el entorno virtual estaría listo, ahora falta ejecutar el archivo que permitirá ejecutar el software.
+
+
