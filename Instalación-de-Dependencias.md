@@ -49,7 +49,7 @@ Please, press ENTER to continue
 
 Debe presionar `ENTER`, luego aceptar los términos escribiendo `yes` y presionar nuevamente `Enter`. Finalmente, se le dará una locación donde será instalado el programa, se recomienda dejar la ruta por defecto, entonces se presiona nuevamente `Enter`. Esto hará que finalmente anaconda sea instalada en el sistema operativo.
 
-### **Windows**
+**Windows**
 
 En este caso se puede instalar mediante la interfaz gráfica ingresando al sitio web de [anaconda](https://www.anaconda.com/) y descargando la aplicación para windows.
 
