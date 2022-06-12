@@ -1,4 +1,6 @@
 <!-- El instalador se elaboró siguiendo la guia en https://www.advancedinstaller.com/create-msi-python-executable.html-->
+
+<!--
 A continuación se detallan los pasos para realizar la instalación del software segun el sistema operativo
 ## Windows
 ### Instalación
@@ -53,3 +55,4 @@ El software se debe desinstalar desde el panel de control de Windows. A continuc
 
 ### Desinstalación
 Para desinstalar el software en Linux, simplemente elimine la carpeta `9836_seismic_project`.
+--!>
