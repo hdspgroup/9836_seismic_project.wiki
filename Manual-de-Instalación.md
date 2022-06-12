@@ -1,9 +1,19 @@
 A continuación se detallan los pasos para realizar la instalación del software:
 
 ### Instalación
-1. Descargar el instalador en los archivos "[releases](https://github.com/carlosh93/9836_seismic_project/releases)" asociados a este proyecto en GitHub.
+1. Descargar el instalador en los archivos "[releases](https://github.com/carlosh93/9836_seismic_project/releases/tag/installer-2)" asociados a este proyecto en GitHub.
 2. Ejecutar el instalador. Probablemente el instalador solicitará permisos de administrador para poder ejecutarse; deberá dar click en aceptar para permitir la ejecución.
 
+![image](https://user-images.githubusercontent.com/58752635/173257760-6c3c134c-f434-43e2-b074-1e3a797f8d09.png)
+
+3. Una vez ejecutado el instalador, solo se deberá escoger el directorio donde se desea instalar, como el software no se instala directamente con los demás programas que tenga el sistema operativo, entonces la instalación es libre y el directorio que escoja puede ser cualquiera que desee usar.
+
+4. Una vez finalizada la instalación, debe dirigirse al directorio donde lo instaló y ejecutar la aplicación `main_window` y el software estará listo para ser usado.
+
+![image](https://user-images.githubusercontent.com/58752635/173257893-b48e0fc0-140a-4b7a-afc6-c47fac56180b.png)
+
+### Desinstalación
+Para desinstalar el software, simplemente elimine el directorio donde lo instaló.
 
 <!-- El instalador se elaboró siguiendo la guia en https://www.advancedinstaller.com/create-msi-python-executable.html-->
 
