@@ -1,4 +1,4 @@
-
+<!---
 En la Figura 1 se muestra la interfaz principal del software, el cual permite ejecutar los distintos algoritmos desarrollados en este proyecto.
 
 <p align="center">
@@ -32,3 +32,4 @@ Una vez seleccionado el dato sísmico, el algoritmo e introducidos los valores d
 <br>
 Figura 4.  Ejecución del algoritmo. 
 </p> 
+---!>
