@@ -1,6 +1,6 @@
 ## **Inicio rápido**
 
-Esta es una guía para instalar las dependencias necesarias para poder ejecutar la aplicación de forma correcta.
+Esta es una guía para instalar las dependencias necesarias para poder ejecutar la aplicación ReDs en modo desarrollador de forma correcta.
 
 ### **Prerequisitos**
 
