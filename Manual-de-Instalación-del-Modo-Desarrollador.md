@@ -100,12 +100,9 @@ o de forma rápida:
 pip install -r requirements.txt
 ```
 
-Los recursos principales para construir la Aplicación se encuentran en la carpeta `gui`. Para ejecutar la aplicación, primero asegúrese de haber instalado el
-paquetes requeridos con:
+Es necesario haber realizado la correcta instalación de las dependencias mencionadas anteriormente antes de acceder a los recursos principales para construir la Aplicación, los cuales se encuentran en la carpeta `gui`. 
 
-`pip install -r requirements.txt`
-
-### **3. Instalar Pycharm**
+### **3. Instalar PyCharm**
 
 PyCharm es un entorno de desarrollo integrado utilizado en programación informática, concretamente para el lenguaje de programación Python.
 
@@ -119,9 +116,9 @@ Cuando se llegué a la siguiente ventana, existen varias opciones a seleccionar,
 
 Se avanza y finalmente se realiza la instalación presionando en `Install`.
 
-### **4. Correr `main_window.py` en Pycharm con el entorno virtual creado**
+### **4. Correr `main_window.py` en PyCharm con el entorno virtual creado**
 
-Ahora se debe abrir Pycharm y se observará el siguiente menú:
+Ahora se debe abrir PyCharm y se observará el siguiente menú:
 
 ![seis](https://user-images.githubusercontent.com/58752635/172511237-dc78f954-7924-4a4f-b731-b96722e1764d.png)
 
@@ -131,7 +128,7 @@ En este menú se debe abrir el proyecto que es el software de sísmica, siguiend
 2. Seleccionar el folder donde se encuentran alojados todos los archivos del software.
 3. Seleccionar `OK`.
 
-Esto permitirá abrir el software de sísmica. Ahora se debe agregar el entorno al proyecto cargado en Pycharm, para ello, se ingresa a `File` -> `Settings`.
+Esto permitirá abrir el software de sísmica. Ahora se debe agregar el entorno al proyecto cargado en PyCharm, para ello, se ingresa a `File` -> `Settings`.
 
 ![image](https://user-images.githubusercontent.com/58752635/172511693-64740267-b773-4ad2-9cd7-b51298568877.png)
 
@@ -152,16 +149,16 @@ Realizando nuevamente un seguimiento para cargar el entorno virtual, se hace lo 
 
 ![siete](https://user-images.githubusercontent.com/58752635/172513084-8ee9c0e0-89e8-4b37-b7f3-e04a871dd00c.png)
 
-Luego presionamos al resto `OK` hasta volver a la interfaz principal de Pycharm y con esto el entorno virtual estaría listo, ahora falta ejecutar el archivo que permitirá ejecutar el software. Para ello, se siguen los siguientes pasos:
+Luego presionamos al resto `OK` hasta volver a la interfaz principal de PyCharm y con esto el entorno virtual estaría listo, ahora falta ejecutar el archivo que permitirá ejecutar el software. Para ello, se siguen los siguientes pasos:
 
 1. Seleccionar `Add Configuration...`.
-2. En el botón (+) se lecciona `Python`.
+2. En el botón (+) selecciona `Python`.
 
 ![ocho](https://user-images.githubusercontent.com/58752635/172514300-752a5360-3c8b-432e-80fa-61f55b060d9b.png)
 
 Aquí se siguen los siguientes pasos:
 
-1. Seleccionar el icono que permitirá escojer el archivo a ejecutar.
+1. Seleccionar el icono que permitirá escoger el archivo a ejecutar.
 2. Seleccionar el archivo a ejecutar.
 3. Presionar `OK`.
 4. Presionar `OK` nuevamente.
