@@ -1,7 +1,6 @@
 Con el propósito de que el usuario pueda comprender mejor como usar este software de sísmica (actualmente en desarrollo), se desarrolló un manual guiado que le explicará como realizar las diversas pruebas disponibles con diferentes tipos de muestras sísmicas para la reconstrucción de trazas.
 
-El manual se encuentra ingresando a este enlace:
-https://drive.google.com/file/d/10vOREr5Ukj4y8-uwzQJRtYX5NKy1O_IF/view?usp=sharing
+El manual se encuentra ingresando a este [enlace](https://github.com/carlosh93/9836_seismic_project/blob/remove-fat-branch/user_manual/UserGuide.pdf)
 
 <!---
 En la Figura 1 se muestra la interfaz principal del software, el cual permite ejecutar los distintos algoritmos desarrollados en este proyecto.
