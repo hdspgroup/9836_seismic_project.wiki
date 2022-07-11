@@ -7,7 +7,7 @@ Esta es una guía para instalar las dependencias necesarias para poder ejecutar 
 1. Instalar anaconda.
 2. Crear entorno virtual en anaconda e instalar dependencias.
 3. Instalar Pycharm.
-4. Correr `main_window.py` en Pycharm con el entorno virtual creado.
+4. Abrir y ejectuar `main_window.py` en Pycharm con el entorno virtual creado.
 
 ## **Instalación paso a paso**
 
@@ -65,20 +65,20 @@ Finalmente, se presiona en `Instalar` y se espera hasta que anaconda queda insta
 ### **2. Creando un entorno virtual**
 
 En linux se debe abrir una nueva terminal `Ctrl + Alt + T`.
-En windows se debe ingresar al menú de inicio y abrir `Anaconda Prompt` que es una terminal para Windows.
+En windows se debe ingresar al menú de inicio, buscar y abrir `Anaconda Prompt`. Esta es una una terminal de Windows dedicada al entorno Anaconda.
 
-Una vez abierta la terminal ingresar el siguiente comando:
+Una vez abierta la terminal, ingrese el siguiente comando:
 
 ```
-conda create -n nombre_entorno python=3.9
+conda create -n reds python=3.9
 ```
 
-en `nombre_entorno` se podrá colocar el nombre que desee que tenga su repositorio y se usará `python 3.9`.
+donde `reds` es el nombre del entorno,  `3.9` es la versión de Python a usar.
 
 Una vez creado el entorno, se podrá acceder a él mediante:
 
 ```
-conda activate nombre_entorno
+conda activate reds
 ```
 Aquí se podrá instalar las dependencias requeridas para el funcionamiento de la aplicación, las cuales son:
 
@@ -87,12 +87,17 @@ pip install numpy
 pip install matplotlib
 pip install scikit-image
 pip install scipy
+pip install pandas
+pip install PyQt5
+pip install pyinstaller
+pip install scikit-image
+pip install scipy
 ```
 
 o de forma rápida:
 
 ```
-pip install numpy matplotlib scikit-image scipy
+pip install -r requirements.txt
 ```
 
 Los recursos principales para construir la Aplicación se encuentran en la carpeta `gui`. Para ejecutar la aplicación, primero asegúrese de haber instalado el
