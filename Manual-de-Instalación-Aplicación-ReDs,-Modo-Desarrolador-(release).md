@@ -192,6 +192,6 @@ Aquí se siguen los siguientes pasos:
 
 Con esto el archivo estará listo para ser ejecutado.
 
-![nueve](https://user-images.githubusercontent.com/58752635/172515025-2b99519b-58d2-41a4-89aa-8e2289576e79.png)
+![image](https://user-images.githubusercontent.com/14241148/178530659-d848603f-5851-48f0-a586-f17564f5b5fd.png)
 
 Finalmente, presionamos en el botón de ejecución que se encuentra en la siguiente imagen y la aplicación será ejecutada y listo para ser usada.
