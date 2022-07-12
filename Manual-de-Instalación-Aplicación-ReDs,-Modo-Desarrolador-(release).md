@@ -1,17 +1,16 @@
-## **Inicio rápido**
-
 Esta es una guía para instalar las dependencias necesarias para poder ejecutar la aplicación ReDs en modo desarrollador de forma correcta. Esta guía de instalación incluye el procedimiento de descarga del repositorio (git clone)
 
-### **Prerequisitos**
+La siguiente guía incluye los siguientes pasos
 
-1. Instalar anaconda.
-2. Crear entorno virtual en anaconda e instalar dependencias.
-3. Instalar Pycharm.
-4. Abrir y ejectuar `main_window.py` en Pycharm con el entorno virtual creado.
+1. Instalación del ambiente Anaconda.
+2. Descarga del repositorio
+2. Creación del entorno virtual en Anaconda, e instalación de dependencias.
+3. Instalación del ambiente integrado de desarrollo (IDE) PyCharm.
+4. Edición y ejecución del script `main_window.py` en PyCharm, con el entorno virtual creado.
 
 ## **Instalación paso a paso**
 
-De acuerdo al sistema operativo las anteriores instrucciones se puede cumplir de la siguiente manera:
+La siguiente guía incluye la instalación del modo desarrollador de ReDs para los sistemas operativos Linux y Windows 10/11. De acuerdo al sistema operativo las instrucciones pueden variar, así:
 
 ### **1. Instalación de anaconda**
 
@@ -64,8 +63,8 @@ Finalmente, se presiona en `Instalar` y se espera hasta que anaconda queda insta
 
 ### **2. Creando un entorno virtual**
 
-En linux se debe abrir una nueva terminal `Ctrl + Alt + T`.
-En windows se debe ingresar al menú de inicio, buscar y abrir `Anaconda Prompt`. Esta es una una terminal de Windows dedicada al entorno Anaconda.
+* En linux se debe abrir una nueva terminal `Ctrl + Alt + T`.
+* En windows se debe ingresar al menú de inicio y buscar `Anaconda Prompt`. Asegúrese de usar la opción "Abrir como administrador". Esta es una una terminal de Windows dedicada al entorno Anaconda.
 
 Una vez abierta la terminal, ingrese el siguiente comando:
 
@@ -73,14 +72,14 @@ Una vez abierta la terminal, ingrese el siguiente comando:
 conda create -n reds python=3.9
 ```
 
-donde `reds` es el nombre del entorno,  `3.9` es la versión de Python a usar.
+donde `reds` es el nombre del entorno, y `3.9` es la versión de Python a usar.
 
 Una vez creado el entorno, se podrá acceder a él mediante:
 
 ```
 conda activate reds
 ```
-Aquí se podrá instalar las dependencias requeridas para el funcionamiento de la aplicación, las cuales son:
+donde podrá instalar las dependencias requeridas para el funcionamiento de la aplicación, las cuales son:
 
 ```
 pip install numpy
@@ -94,7 +93,7 @@ pip install scikit-image
 pip install scipy
 ```
 
-o de forma rápida:
+También puede realizar la instalación de dependencias de forma rápida usando la instrucción:
 
 ```
 pip install -r requirements.txt
