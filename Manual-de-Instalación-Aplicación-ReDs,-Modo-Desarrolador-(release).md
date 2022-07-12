@@ -3,8 +3,8 @@ Esta es una guía para instalar las dependencias necesarias para poder ejecutar 
 La siguiente guía incluye los siguientes pasos
 
 1. Instalación del ambiente Anaconda.
-2. Descarga del repositorio
 2. Creación del entorno virtual en Anaconda, e instalación de dependencias.
+2. Descarga del repositorio.
 3. Instalación del ambiente integrado de desarrollo (IDE) PyCharm.
 4. Edición y ejecución del script `main_window.py` en PyCharm, con el entorno virtual creado.
 
@@ -99,9 +99,17 @@ También puede realizar la instalación de dependencias de forma rápida usando 
 pip install -r requirements.txt
 ```
 
-Es necesario haber realizado la correcta instalación de las dependencias mencionadas anteriormente antes de acceder a los recursos principales para construir la Aplicación, los cuales se encuentran en la carpeta `gui`. 
+Es necesario haber realizado la correcta instalación de las dependencias mencionadas anteriormente antes de acceder a los recursos principales para construir la aplicación ReDs. 
 
-### **3. Instalar PyCharm**
+### **3. Descargar el contenido del repositorio**
+
+Para descargar (clonar) el contenido del repositorio es necesario establecer la ruta deseada donde se desea alojar la copia. Para este ejemplo alojaremos la copia del repositorio en la raiz de la unidad `C`. Para cambiar a la unidad `C` usaremos la instrucción:
+
+```
+c:
+```
+
+### **4. Instalar PyCharm**
 
 PyCharm es un entorno de desarrollo integrado utilizado en programación informática, concretamente para el lenguaje de programación Python.
 
