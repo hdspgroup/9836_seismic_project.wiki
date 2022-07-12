@@ -146,9 +146,8 @@ Se avanza y finalmente se realiza la instalación presionando en `Install`.
 ### **4. Correr `main_window.py` en PyCharm con el entorno virtual creado**
 
 Ahora se debe abrir PyCharm y se observará el siguiente menú:
-![image](https://user-images.githubusercontent.com/14241148/178525482-37afc9ce-421c-49a4-b02f-5d195b54f2fa.png)
 
-![seis](https://user-images.githubusercontent.com/58752635/172511237-dc78f954-7924-4a4f-b731-b96722e1764d.png)
+![image](https://user-images.githubusercontent.com/14241148/178525482-37afc9ce-421c-49a4-b02f-5d195b54f2fa.png)
 
 En este menú se debe abrir el proyecto que es el software de sísmica, siguiendo el orden:
 
@@ -175,7 +174,7 @@ Realizando nuevamente un seguimiento para cargar el entorno virtual, se hace lo 
 3. Seleccionar el `Interpreter` (generalmente aparece por defecto al haber instalado previamente el entorno virtual con `Anaconda Prompt`.
 4. Presionar `OK`.
 
-![siete](https://user-images.githubusercontent.com/58752635/172513084-8ee9c0e0-89e8-4b37-b7f3-e04a871dd00c.png)
+![image](https://user-images.githubusercontent.com/14241148/178526923-f6a1d2a5-96ef-40ef-9a80-463833de4ceb.png)
 
 Luego presionamos al resto `OK` hasta volver a la interfaz principal de PyCharm y con esto el entorno virtual estaría listo, ahora falta ejecutar el archivo que permitirá ejecutar el software. Para ello, se siguen los siguientes pasos:
 
