@@ -1,6 +1,6 @@
 ## **Inicio rápido**
 
-Esta es una guía para instalar las dependencias necesarias para poder ejecutar la aplicación ReDs en modo desarrollador de forma correcta. Esta guía de instalación supone que ya se ha descargado correctamente el contenido del repositorio.
+Esta es una guía para instalar las dependencias necesarias para poder ejecutar la aplicación ReDs en modo desarrollador de forma correcta. Esta guía de instalación incluye el procedimiento de descarga del repositorio (git clone)
 
 ### **Prerequisitos**
 
