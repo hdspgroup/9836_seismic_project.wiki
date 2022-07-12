@@ -103,11 +103,31 @@ Es necesario haber realizado la correcta instalación de las dependencias mencio
 
 ### **3. Descargar el contenido del repositorio**
 
-Para descargar (clonar) el contenido del repositorio es necesario establecer la ruta deseada donde se desea alojar la copia. Para este ejemplo alojaremos la copia del repositorio en la raiz de la unidad `C`. Para cambiar a la unidad `C` usaremos la instrucción:
+Para descargar (clonar) el contenido del repositorio es necesario establecer la ruta deseada donde se desea alojar la copia. Para este ejemplo alojaremos la copia del repositorio en la raiz de la unidad `C:\`. Para cambiar a la unidad `C:\` usaremos la instrucción:
 
 ```
 c:
 ```
+
+Es posible que la consola se encuentre direccionada a alguna carpeta, como por ejemplo:
+
+```
+(reds) C:\Windows\system32>
+```
+
+Use el comando `cd..` tantas veces como sea necesario hasta que la consola apunte a la raíz de la unidad, así:
+
+```
+(reds) C:\>
+```
+
+Una vez en la ruta deseada descargaremos el repositorio usando la instrucción
+
+```
+git clone https://github.com/carlosh93/9836_seismic_project.git
+```
+
+Esto creará una copia del repositorio en `C:\9836_seismic_project`
 
 ### **4. Instalar PyCharm**
 
