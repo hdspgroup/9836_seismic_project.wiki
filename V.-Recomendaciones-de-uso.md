@@ -1,5 +1,9 @@
 El objetivo primordial de la elaboración de este documento, se relaciona con las mejores prácticas de uso que se deben tener con relación al software para lograr obtener los resultados esperados. A continuación se listan algunas recomendaciones a tener en cuenta:
+
 * Al dar click en el botón iniciar, la ventana principal sigue estando habilitada por lo cual se puede mover, y dar click en los botones. Sin embargo, se recomienda no manipular la ventana para evitar demoras en el procesamiento. Dependiendo del equipo de cómputo utilizado y del algoritmo seleccionado, se puede elevar el consumo de CPU y memoria RAM al manipular la ventana principal. En el futuro se plantea implementar técnicas para mejorar el rendimiento y evitar que el usuario manipule la interfaz de manera inadecuada.
+
 * Actualmente, el software solo permite cargar archivos .npy en el campo "Dato Sísmico". Específicamente, los datos se encuentran en archivos numpy y su estructura se especifica en el archivo "[README](https://github.com/carlosh93/9836_seismic_project/blob/main/data/README.md)" de la carpeta "data".
+
 * Al terminar el procesamiento, el resultado se guarda en un archivo numpy con el mismo nombre especificado en el campo "Guardar como" de la interfaz. Por defecto, estos archivos se guardan en la carpeta "Results" que se genera dentro de la carpeta principal del proyecto. Los archivos se guardan con extension ".npz" y contienen un diccionario python con los siguientes atributos: `['x_result', 'hist', 'sampling']`. 'x_result' contiene la imagen sísmica reconstruida, 'hist' contiene información de la optimización y 'sampling' contiene información del muestreo.
+
 * Se recomienda utilizar valores de parámetros cercanos a los valores por defecto. Por lo general los parámetros se especifican entre 0 y 1. No se recomienda utilizar valores muy grandes (>100). 
