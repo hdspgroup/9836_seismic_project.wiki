@@ -146,6 +146,7 @@ Se avanza y finalmente se realiza la instalación presionando en `Install`.
 ### **4. Correr `main_window.py` en PyCharm con el entorno virtual creado**
 
 Ahora se debe abrir PyCharm y se observará el siguiente menú:
+![image](https://user-images.githubusercontent.com/14241148/178525482-37afc9ce-421c-49a4-b02f-5d195b54f2fa.png)
 
 ![seis](https://user-images.githubusercontent.com/58752635/172511237-dc78f954-7924-4a4f-b731-b96722e1764d.png)
 
