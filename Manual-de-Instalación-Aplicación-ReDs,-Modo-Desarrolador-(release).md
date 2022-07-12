@@ -176,7 +176,13 @@ Realizando nuevamente un seguimiento para cargar el entorno virtual, se hace lo 
 
 ![image](https://user-images.githubusercontent.com/14241148/178526923-f6a1d2a5-96ef-40ef-9a80-463833de4ceb.png)
 
-Luego presionamos al resto `OK` hasta volver a la interfaz principal de PyCharm y con esto el entorno virtual estaría listo, ahora falta ejecutar el archivo que permitirá ejecutar el software. Para ello, se siguen los siguientes pasos:
+Si no conoce la ruta del ambiente reds, entonces puede averiguarla con la siguiente instrucción:
+
+```
+conda info --envs
+```
+
+Luego presionamos `OK` a todas las ventanas abiertas  hasta volver a la interfaz principal de PyCharm y con esto el entorno virtual estaría listo, ahora falta ejecutar el archivo que permitirá ejecutar el software. Para ello, se siguen los siguientes pasos:
 
 1. Seleccionar `Add Configuration...`.
 2. En el botón (+) selecciona `Python`.
