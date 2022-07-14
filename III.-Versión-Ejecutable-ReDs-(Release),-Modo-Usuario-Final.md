@@ -7,4 +7,5 @@ En este repositorio encontrará dos archivos, según el sistema operativo:
 
 Descargue y descomprima el archivo según su sistema operativo.
 
+### Nota
 Para la versión `debian`, se debe descomprimir el archivo zip y en el directorio destino, desde la consola, ejecutar `sudo apt install ./*.deb`. Para ejecutar la aplicación ReDs se debe invocar desde la consola usando `reds.sh`.
