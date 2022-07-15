@@ -1,4 +1,4 @@
-Con el propósito de que el usuario pueda comprender mejor como usar este software de sísmica (actualmente en desarrollo), se desarrolló un manual guiado que le explicará como realizar las diversas pruebas disponibles con diferentes tipos de muestras sísmicas para la reconstrucción de trazas.
+Con el propósito de que el usuario pueda comprender mejor como usar este software de sísmica (actualmente en desarrollo), se desarrolló un manual guiado que le explicará como realizar las diversas herramientas disponibles con diferentes tipos de muestras sísmicas para la reconstrucción de trazas.
 
 El manual se encuentra ingresando a este [enlace](https://github.com/carlosh93/9836_seismic_project/blob/main/user_manual/UserGuide.pdf)
 
