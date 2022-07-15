@@ -2,10 +2,10 @@ La siguiente wiki contiene la información necesaria para instalación del modo 
 
 En detalle, esta wiki contiene:
 
-* Manual de instalación del modo desarrollador
-* Manual de compilación de nuevas versiones ejecutables
-* Manual de instalación del modo usuario final
-* Manual de usuario
-* Ejemplo rápido de uso
-* Recomendaciones del software desarrollado en el proyecto 9836.
+* Manual de Instalación Aplicación ReDs, Modo Desarrolador
+* Manual de Compilación del Ejecutable (Release), Modo Desarrollador
+* Versión Ejecutable ReDs (Release), Modo Usuario Final
+* Manual de uso, Modo Usuario Final
+* Ejemplo Rápido de Uso, Modo Usuario Final
+* Recomendaciones de uso
 
