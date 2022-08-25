@@ -1,3 +1,3 @@
 Con el propósito de que el usuario pueda comprender mejor como usar este software de sísmica (actualmente en desarrollo), se desarrolló una colección de ejemplos que le explicará como realizar las diversas pruebas disponibles con diferentes tipos de muestras sísmicas para la reconstrucción de trazas.
 
-El manual se encuentra ingresando a este [enlace](https://github.com/carlosh93/9836_seismic_project/blob/main/user_manual/UserExample.pdf)
+El manual se encuentra ingresando a este [enlace](https://github.com/carlosh93/9836_seismic_project/blob/main/Desarrollo/ReDS/user_manual/UserExample.pdf)
