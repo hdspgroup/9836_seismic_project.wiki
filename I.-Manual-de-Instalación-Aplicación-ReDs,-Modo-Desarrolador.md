@@ -102,40 +102,33 @@ Esto creará una copia del repositorio en `C:\9836_seismic_project`
 * En linux se debe abrir una nueva terminal `Ctrl + Alt + T`.
 * En windows se debe ingresar al menú de inicio y buscar `Anaconda Prompt`. Asegúrese de usar la opción "Abrir como administrador". Esta es una una terminal de Windows dedicada al entorno Anaconda.
 
-Una vez abierta la terminal, ingrese el siguiente comando:
+Una vez abierta la terminal, use el comando `cd..` tantas veces como sea necesario hasta que la consola apunte a la raíz de la unidad, así:
 
 ```
-conda create -n reds python=3.9
+(base) C:\>
 ```
 
-donde `reds` es el nombre del entorno, y `3.9` es la versión de Python a usar.
+Ingrese dirijase a la ruta donde se encuentra el repositorio, así:
 
-Una vez creado el entorno, se podrá acceder a él mediante:
+```
+cd 9836_seismic_project
+```
+
+Una vez se encuentre en el directorio del repositorio podemos crear el ambiente de manera automática usando las instrucciones contenidas en el archivo YML así:
+
+```
+conda env create -f enviro_reds.yml
+```
+
+Esto creará el ambiente 'reds' con todas las librerías necesarias para la correcta ejecución de ReDs. Como último paso se debe activar el ambiente reds con la instrucción
 
 ```
 conda activate reds
 ```
-donde podrá instalar las dependencias requeridas para el funcionamiento de la aplicación, las cuales son:
 
-```
-pip install numpy
-pip install matplotlib
-pip install scikit-image
-pip install scipy
-pip install pandas
-pip install PyQt5
-pip install pyinstaller
-pip install scikit-image
-pip install scipy
-```
+Es necesario haber realizado la correcta creación del ambiente con las dependencias requeridas de acceder a los recursos principales para construir la aplicación ReDs. 
 
-También puede realizar la instalación de dependencias de forma rápida usando la instrucción:
-
-```
-pip install -r requirements.txt
-```
-
-Es necesario haber realizado la correcta instalación de las dependencias mencionadas anteriormente antes de acceder a los recursos principales para construir la aplicación ReDs. 
+****
 
 ### **4. Instalar PyCharm**
 
