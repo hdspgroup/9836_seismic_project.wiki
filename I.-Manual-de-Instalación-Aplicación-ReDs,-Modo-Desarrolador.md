@@ -108,7 +108,7 @@ Una vez abierta la terminal, use el comando `cd..` tantas veces como sea necesar
 (base) C:\>
 ```
 
-Ingrese dirijase a la ruta donde se encuentra el repositorio, así:
+Ingrese al directorio donde se encuentra el repositorio, así:
 
 ```
 cd 9836_seismic_project
