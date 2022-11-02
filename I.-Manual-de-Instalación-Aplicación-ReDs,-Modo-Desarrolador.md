@@ -8,6 +8,8 @@ La siguiente guía incluye los siguientes pasos
 4. Instalación del ambiente integrado de desarrollo (IDE) PyCharm.
 5. Edición y ejecución del script `main_window.py` en PyCharm, con el entorno virtual creado.
 
+****
+
 ## **Instalación paso a paso**
 
 La siguiente guía incluye la instalación del modo desarrollador de ReDs para los sistemas operativos Linux y Windows 10/11. De acuerdo al sistema operativo las instrucciones pueden variar, así:
@@ -90,6 +92,10 @@ git clone https://github.com/carlosh93/9836_seismic_project.git
 ```
 
 Esto creará una copia del repositorio en `C:\9836_seismic_project`
+
+
+****
+
 
 ### **3. Creando un entorno virtual**
 
