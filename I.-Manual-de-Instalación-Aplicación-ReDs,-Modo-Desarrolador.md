@@ -3,10 +3,10 @@ Esta es una guía para instalar las dependencias necesarias para poder ejecutar 
 La siguiente guía incluye los siguientes pasos
 
 1. Instalación del ambiente Anaconda.
-2. Creación del entorno virtual en Anaconda, e instalación de dependencias.
 2. Descarga del repositorio.
-3. Instalación del ambiente integrado de desarrollo (IDE) PyCharm.
-4. Edición y ejecución del script `main_window.py` en PyCharm, con el entorno virtual creado.
+3. Creación del entorno virtual en Anaconda, e instalación de dependencias.
+4. Instalación del ambiente integrado de desarrollo (IDE) PyCharm.
+5. Edición y ejecución del script `main_window.py` en PyCharm, con el entorno virtual creado.
 
 ## **Instalación paso a paso**
 
@@ -14,7 +14,7 @@ La siguiente guía incluye la instalación del modo desarrollador de ReDs para l
 
 ### **1. Instalación de anaconda**
 
-**Linux**
+* **Linux**
 
 Abrir una terminal `Ctrl + Alt + T` y seguir los siguientes pasos:
 
@@ -49,7 +49,7 @@ Please, press ENTER to continue
 
 Debe presionar `ENTER`, luego aceptar los términos escribiendo `yes` y presionar nuevamente `Enter`. Finalmente, se le dará una locación donde será instalado el programa, se recomienda dejar la ruta por defecto, entonces se presiona nuevamente `Enter`. Esto hará que finalmente anaconda sea instalada en el sistema operativo.
 
-**Windows**
+* **Windows**
 
 En este caso se puede instalar mediante la interfaz gráfica ingresando al sitio web de [anaconda](https://www.anaconda.com/) y descargando la aplicación para windows.
 
@@ -61,7 +61,37 @@ Al llegar a la siguiente ventana es importante se se seleccione la primera opci�
 
 Finalmente, se presiona en `Instalar` y se espera hasta que anaconda queda instalado.
 
-### **2. Creando un entorno virtual**
+******
+
+### **2. Descargar el contenido del repositorio**
+
+Para descargar (clonar) el contenido del repositorio es necesario establecer la ruta deseada donde se desea alojar la copia. Para este ejemplo alojaremos la copia del repositorio en la raiz de la unidad `C:\`. Para cambiar a la unidad `C:\` usaremos la instrucción:
+
+```
+c:
+```
+
+Es posible que la consola se encuentre direccionada a alguna carpeta, como por ejemplo:
+
+```
+(base) C:\Windows\system32>
+```
+
+Use el comando `cd..` tantas veces como sea necesario hasta que la consola apunte a la raíz de la unidad, así:
+
+```
+(base) C:\>
+```
+
+Una vez en la ruta deseada descargaremos el repositorio usando la instrucción
+
+```
+git clone https://github.com/carlosh93/9836_seismic_project.git
+```
+
+Esto creará una copia del repositorio en `C:\9836_seismic_project`
+
+### **3. Creando un entorno virtual**
 
 * En linux se debe abrir una nueva terminal `Ctrl + Alt + T`.
 * En windows se debe ingresar al menú de inicio y buscar `Anaconda Prompt`. Asegúrese de usar la opción "Abrir como administrador". Esta es una una terminal de Windows dedicada al entorno Anaconda.
@@ -100,34 +130,6 @@ pip install -r requirements.txt
 ```
 
 Es necesario haber realizado la correcta instalación de las dependencias mencionadas anteriormente antes de acceder a los recursos principales para construir la aplicación ReDs. 
-
-### **3. Descargar el contenido del repositorio**
-
-Para descargar (clonar) el contenido del repositorio es necesario establecer la ruta deseada donde se desea alojar la copia. Para este ejemplo alojaremos la copia del repositorio en la raiz de la unidad `C:\`. Para cambiar a la unidad `C:\` usaremos la instrucción:
-
-```
-c:
-```
-
-Es posible que la consola se encuentre direccionada a alguna carpeta, como por ejemplo:
-
-```
-(reds) C:\Windows\system32>
-```
-
-Use el comando `cd..` tantas veces como sea necesario hasta que la consola apunte a la raíz de la unidad, así:
-
-```
-(reds) C:\>
-```
-
-Una vez en la ruta deseada descargaremos el repositorio usando la instrucción
-
-```
-git clone https://github.com/carlosh93/9836_seismic_project.git
-```
-
-Esto creará una copia del repositorio en `C:\9836_seismic_project`
 
 ### **4. Instalar PyCharm**
 
