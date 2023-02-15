@@ -6,7 +6,7 @@ La siguiente guía incluye los siguientes pasos
 2. Descarga del repositorio.
 3. Creación del entorno virtual en Anaconda, e instalación de dependencias.
 4. Instalación del ambiente integrado de desarrollo (IDE) PyCharm.
-5. Edición y ejecución del script `main_window.py` en PyCharm, con el entorno virtual creado.
+5. Edición y ejecución del script `launcher_window.py` en PyCharm, con el entorno virtual creado.
 
 ****
 
@@ -144,7 +144,7 @@ Cuando se llegué a la siguiente ventana, existen varias opciones a seleccionar,
 
 Se avanza y finalmente se realiza la instalación presionando en `Install`.
 
-### **4. Correr `main_window.py` en PyCharm con el entorno virtual creado**
+### **4. Correr `launcher_window.py` en PyCharm con el entorno virtual creado**
 
 Ahora se debe abrir PyCharm y se observará el siguiente menú:
 
