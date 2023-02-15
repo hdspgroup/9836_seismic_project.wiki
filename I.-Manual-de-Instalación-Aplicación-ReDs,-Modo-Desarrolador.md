@@ -199,6 +199,6 @@ Aquí se siguen los siguientes pasos:
 
 Con esto el archivo estará listo para ser ejecutado.
 
-![image](https://user-images.githubusercontent.com/14241148/178530659-d848603f-5851-48f0-a586-f17564f5b5fd.png)
+![image](https://user-images.githubusercontent.com/14241148/219097857-839425bb-1c8e-461d-a142-a1ddca33921b.png)
 
 Finalmente, presionamos en el botón de ejecución que se encuentra en la parte superior derecha de la interfaz de PyCharm y la aplicación será ejecutada.
