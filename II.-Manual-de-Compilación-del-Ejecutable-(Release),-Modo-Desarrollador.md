@@ -28,7 +28,7 @@ conda activate reds
 3. Genere la versión ejecutable (release) con la instrucción:
 
 ```
-pyinstaller launch_window.spec
+pyinstaller main_window.spec
 ```
 
-4. Una vez termine el proceso encontrará el ejecutable `launch_window.exe` en la ruta `C:\9836_seismic_project\dist\launch_window`
+4. Una vez termine el proceso encontrará el ejecutable `launch_window.exe` en la ruta `C:\9836_seismic_project\dist\main_window`
