@@ -114,10 +114,11 @@ Ingrese al directorio donde se encuentra el repositorio, así:
 cd 9836_seismic_project
 ```
 
-Una vez se encuentre en el directorio del repositorio podemos crear el ambiente de manera automática usando las instrucciones contenidas en el archivo YML así:
+Una vez se encuentre en el directorio del repositorio podemos crear el ambiente de manera automática usando las instrucciones contenidas en el archivo YML así, para windows o linux:
 
 ```
 conda env create -f enviro_reds.yml
+conda env create -f enviro_reds_linux.yml
 ```
 
 Esto creará el ambiente 'reds' con todas las librerías necesarias para la correcta ejecución de ReDs. Como último paso se debe activar el ambiente reds con la instrucción
