@@ -200,6 +200,8 @@ Aquí se siguen los siguientes pasos:
 
 Con esto el archivo estará listo para ser ejecutado.
 
+Actualización: El archivo .py a ejecutar es run_ReDS.py, y se encuentra en la raiz del repositorio
+
 ![image](https://user-images.githubusercontent.com/14241148/219097857-839425bb-1c8e-461d-a142-a1ddca33921b.png)
 
 Finalmente, presionamos en el botón de ejecución que se encuentra en la parte superior derecha de la interfaz de PyCharm y la aplicación será ejecutada.
